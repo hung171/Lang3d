@@ -27,7 +27,7 @@ function Root() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Lang3d/">
       <App />
     </BrowserRouter>
   );
